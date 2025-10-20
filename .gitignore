@@ -1,3 +1,11 @@
 backend/.env
 *.env
+.envhiya/
+venv/
+env/
+*/venv/
+*/hiya/
+*.pyc
+__pycache__/
 .env
+backend/.env
